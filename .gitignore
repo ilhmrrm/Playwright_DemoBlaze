@@ -1,0 +1,6 @@
+log.txt
+reports/pdf/
+playwright-report/
+test-results/
+node_modules/
+.env
